@@ -1,11 +1,9 @@
 Customer_ID,rating,comment
-1,4,Great service and fast delivery
-2,,The product quality was okay
-3,5,Loved it will buy again
-4,3,
-5,,Not satisfied with packaging
-6,2,Item arrived damaged
-7,4,
-8,5,Excellent experience overall
-9,1,Very disappointed with quality
-10,3,Average product nothing special
+C1,4.0,Great service
+C2,,Good product
+C3,5.0,
+C4,2.0,Not satisfied
+C5,,Average experience
+C6,3.0,
+C7,4.0,Loved it
+C8,,Will buy again
